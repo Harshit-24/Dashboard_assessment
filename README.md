@@ -1,16 +1,41 @@
-# React + Vite
+# Product Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple product dashboard built using React and Redux Toolkit.  
+The app fetches products from Fake Store API and allows users to search, filter, sort and add products to favorites.
 
-Currently, two official plugins are available:
+The main goal of this project was to demonstrate modern frontend practices like global state management, async handling and testing.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
 
-## React Compiler
+- React (Vite)
+- Redux Toolkit
+- React Router
+- Tailwind CSS
+- Vitest + React Testing Library
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Product listing in responsive grid
+- Search by product title (debounced)
+- Filter by category and sort by price
+- Product detail page
+- Add / remove favorites (stored in Redux)
+- Basic accessibility support
+- Unit and integration tests
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Setup Instructions
+
+```bash
+npm install
+npm run dev
+```
+
+## To run tests:
+
+```bash
+npm run test
+```
+
+##Live demo
+Deployed on Vercel:
+👉 https://dashboard-assessment-ivory.vercel.app/
